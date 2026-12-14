@@ -1,4 +1,7 @@
 tree
 zsh
+zsh-async
 zsh-syntax-highlighting
 zsh-autosuggestions
+pyenv
+awscli
